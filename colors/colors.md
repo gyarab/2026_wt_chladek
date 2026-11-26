@@ -1,7 +1,7 @@
 
 # Psychologie barev loga firmy SCS Software
 
-![Logo SCS Software](https://upload.wikimedia.org/wikipedia/commons/4/4a/SCS_Software_logo.svg)
+![Logo SCS Software](https://commons.wikimedia.org/wiki/Special:FilePath/SCS_Software_logo.png)
 
 **SCS Software** je česká společnost se sídlem v Praze, která vyvíjí počítačové hry. Známá je především díky hrám *Euro Truck Simulator 2* a *American Truck Simulator*.
 
