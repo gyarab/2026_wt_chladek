@@ -23,4 +23,4 @@ Logo SCS Software dobře vystihuje charakter firmy. Jeho barvy vytvářejí doje
 
 - [Oficiální stránky SCS Software](https://www.scssoft.com/)
 - [Informace o společnosti](https://www.scssoft.com/about)
-- [Přímý odkaz na logo (SVG)](https://upload.wikimedia.org/wikipedia/commons/4/4a/SCS_Software_logo.svg)
+- [Přímý odkaz na logo (PNG)](https://commons.wikimedia.org/wiki/Special:FilePath/SCS_Software_logo.png)
