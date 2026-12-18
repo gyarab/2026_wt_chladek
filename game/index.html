@@ -38,23 +38,24 @@
     </div>
 
     <aside class="settings">
-      <button class="btn-solid" type="button" onclick="startGame">zacit</button>
+      <button class="btn-solid" type="button" onclick="startGame()">zacit</button>
+      <button class="btn-solid" type="button" onclick="endGame()">ukoncit</button>
     </aside>
 
     <main id="gameField">
       <div class="row row-cols-3 lg:row-cols-4 xl:row-cols-6">
-       <div class="gameCards ratio-1x1"><button class="btn-solid " type="button">krovi</button></div>
-       <div class="gameCards ratio-1x1"><button class="btn-solid " type="button">krovi</button></div>
-       <div class="gameCards ratio-1x1"><button class="btn-solid " type="button">krovi</button></div>
-       <div class="gameCards ratio-1x1"><button class="btn-solid " type="button">krovi</button></div>
-       <div class="gameCards ratio-1x1"><button class="btn-solid " type="button">krovi</button></div>
-       <div class="gameCards ratio-1x1"><button class="btn-solid " type="button">krovi</button></div>
-       <div class="gameCards ratio-1x1"><button class="btn-solid " type="button">krovi</button></div>
-       <div class="gameCards ratio-1x1"><button class="btn-solid " type="button">krovi</button></div>
-       <div class="gameCards ratio-1x1"><button class="btn-solid " type="button">krovi</button></div>
-       <div class="gameCards ratio-1x1"><button class="btn-solid " type="button">krovi</button></div>
-       <div class="gameCards ratio-1x1"><button class="btn-solid " type="button">krovi</button></div>
-       <div class="gameCards ratio-1x1"><button class="btn-solid " type="button">krovi</button></div>
+       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card1')" type="button" id="card1">krovi</button></div>
+       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card2')" type="button" id="card2">krovi</button></div>
+       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card3')" type="button" id="card3">krovi</button></div>
+       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card4')" type="button" id="card4">krovi</button></div>
+       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card5')" type="button" id="card5">krovi</button></div>
+       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card6')" type="button" id="card6">krovi</button></div>
+       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card7')" type="button" id="card7">krovi</button></div>
+       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card8')" type="button" id="card8">krovi</button></div>
+       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card9')" type="button" id="card9">krovi</button></div>
+       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card10')" type="button" id="card10">krovi</button></div>
+       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card11')" type="button" id="card11">krovi</button></div>
+       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card12')" type="button" id="card12">krovi</button></div>
       </div>
     </main>
 
