@@ -2,8 +2,27 @@
     height: 500px;
 }
 .gameCards{
-    border: 1px solid white;
     display: flex;
     justify-content: center;
     align-items: center;
 }
+img{
+    width:100%;
+    border: 1px solid black;
+}
+.settings{
+    min-height: 50px;
+    background-color: gray;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;    
+}
+#counter{
+    display: inline flex;
+    align-items: center;
+}
+#countdown{
+    display: inline-flex;
+    align-items: center;
+}
+

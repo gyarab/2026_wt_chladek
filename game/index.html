@@ -38,24 +38,28 @@
     </div>
 
     <aside class="settings">
-      <button class="btn-solid" type="button" onclick="startGame()">zacit</button>
-      <button class="btn-solid" type="button" onclick="endGame()">ukoncit</button>
+      <div id="btn-settings">
+        <button class="btn-solid" type="button" onclick="startGame()">ZAČÍT</button>
+        <button class="btn-solid" type="button" onclick="endGame()">UKONČIT</button>
+      </div>
+      <div id="counter" class="btn-solid">Zneškodněných teroristů: <div id="counter-value">0</div></div>
+      <div id="countdown" class="btn-solid"><div id="countdown-value">0</div>s</div>
     </aside>
 
     <main id="gameField">
       <div class="row row-cols-3 lg:row-cols-4 xl:row-cols-6">
-       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card1')" type="button" id="card1">krovi</button></div>
-       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card2')" type="button" id="card2">krovi</button></div>
-       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card3')" type="button" id="card3">krovi</button></div>
-       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card4')" type="button" id="card4">krovi</button></div>
-       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card5')" type="button" id="card5">krovi</button></div>
-       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card6')" type="button" id="card6">krovi</button></div>
-       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card7')" type="button" id="card7">krovi</button></div>
-       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card8')" type="button" id="card8">krovi</button></div>
-       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card9')" type="button" id="card9">krovi</button></div>
-       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card10')" type="button" id="card10">krovi</button></div>
-       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card11')" type="button" id="card11">krovi</button></div>
-       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card12')" type="button" id="card12">krovi</button></div>
+       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card1')" type="button" ><img id="card1" src="./img/Csgo_dust2.0.jpg"></button></div>
+       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card2')" type="button" ><img id="card2" src="./img/Csgo_dust2.0.jpg"></button></div>
+       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card3')" type="button" ><img id="card3" src="./img/Csgo_dust2.0.jpg"></button></div>
+       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card4')" type="button" ><img id="card4" src="./img/Csgo_dust2.0.jpg"></button></div>
+       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card5')" type="button" ><img id="card5" src="./img/Csgo_dust2.0.jpg"></button></div>
+       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card6')" type="button" ><img id="card6" src="./img/Csgo_dust2.0.jpg"></button></div>
+       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card7')" type="button" ><img id="card7" src="./img/Csgo_dust2.0.jpg"></button></div>
+       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card8')" type="button" ><img id="card8" src="./img/Csgo_dust2.0.jpg"></button></div>
+       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card9')" type="button" ><img id="card9" src="./img/Csgo_dust2.0.jpg"></button></div>
+       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card10')" type="button" ><img id="card10" src="./img/Csgo_dust2.0.jpg"></button></div>
+       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card11')" type="button" ><img id="card11" src="./img/Csgo_dust2.0.jpg"></button></div>
+       <div class="gameCards ratio-1x1"><button class="btn-solid" onclick="nextCard('card12')" type="button" ><img id="card12" src="./img/Csgo_dust2.0.jpg"></button></div>
       </div>
     </main>
 
